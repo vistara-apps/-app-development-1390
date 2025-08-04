@@ -40,60 +40,44 @@ function Header() {
 
             <nav className={`nav ${mobileMenuOpen ? 'mobile-open' : ''}`}>
               <Link 
-                to="/device-setup" 
-                className={isActive('/device-setup') ? 'active' : ''}
-              >
-                Device Setup
-              </Link>
-              <Link 
-                to="/app-configuration"
-                className={isActive('/app-configuration') ? 'active' : ''}
-              >
-                App Config
-              </Link>
-              <Link 
                 to="/video-support"
-                className={isActive('/video-support') ? 'active' : ''}
+                className={`nav-link get-help-btn ${isActive('/video-support') ? 'active' : ''}`}
               >
-                Video Support
+                🆘 Get Help Now
               </Link>
               <Link 
                 to="/guides"
-                className={isActive('/guides') ? 'active' : ''}
+                className={`nav-link ${isActive('/guides') ? 'active' : ''}`}
               >
-                Guides
-              </Link>
-              <Link 
-                to="/pricing"
-                className={isActive('/pricing') ? 'active' : ''}
-              >
-                Pricing
+                📚 Guides
               </Link>
               
               {user ? (
                 <>
                   <Link 
                     to="/dashboard"
-                    className={isActive('/dashboard') ? 'active' : ''}
+                    className={`nav-link ${isActive('/dashboard') ? 'active' : ''}`}
                   >
-                    Dashboard
+                    🏠 Dashboard
                   </Link>
-                  <ConnectButton />
                   <button 
                     onClick={logout}
-                    className="btn btn-outline"
-                    style={{ marginLeft: '1rem' }}
+                    className="btn btn-outline nav-btn"
                   >
-                    Logout
+                    Sign Out
                   </button>
                 </>
               ) : (
                 <>
-                  <ConnectButton />
+                  <Link 
+                    to="/pricing"
+                    className={`nav-link ${isActive('/pricing') ? 'active' : ''}`}
+                  >
+                    💳 Plans
+                  </Link>
                   <button 
                     onClick={() => setShowLoginModal(true)}
-                    className="btn btn-primary"
-                    style={{ marginLeft: '1rem' }}
+                    className="btn btn-primary nav-btn"
                   >
                     Sign In
                   </button>
@@ -115,22 +99,34 @@ function Header() {
           }
           
           .nav {
-            position: absolute;
-            top: 100%;
+            position: fixed;
+            top: 100px;
             left: 0;
             right: 0;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-color: #1e40af;
             flex-direction: column;
             padding: 2rem;
             display: none;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+            border-top: 4px solid #1d4ed8;
+            z-index: 1000;
           }
           
           .nav.mobile-open {
             display: flex;
           }
           
-          .nav a, .nav button {
-            margin-bottom: 1rem;
+          .nav-link, .nav-btn {
+            margin-bottom: 1.5rem;
+            width: 100%;
+            justify-content: center;
+            font-size: 1.3rem;
+            padding: 16px 24px;
+            min-height: 56px;
+          }
+          
+          .nav-btn {
+            margin-left: 0;
           }
         }
       `}</style>
