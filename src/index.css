@@ -5,11 +5,11 @@
 }
 
 body {
-  font-family: 'Georgia', serif;
-  font-size: 18px;
-  line-height: 1.6;
-  color: #333;
-  background-color: #f8f9fa;
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #1a1a1a;
+  background-color: #ffffff;
 }
 
 .container {
@@ -20,79 +20,95 @@ body {
 
 /* Senior-friendly typography */
 h1 {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  font-weight: bold;
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.3;
 }
 
 h2 {
-  font-size: 2rem;
-  margin-bottom: 0.8rem;
+  font-size: 2.2rem;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  line-height: 1.4;
 }
 
 h3 {
-  font-size: 1.5rem;
-  margin-bottom: 0.6rem;
+  font-size: 1.7rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  line-height: 1.4;
 }
 
 p {
-  margin-bottom: 1rem;
-  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  line-height: 1.7;
 }
 
 /* Button styles with large, accessible design */
 .btn {
-  padding: 16px 24px;
-  font-size: 1.2rem;
-  font-weight: bold;
+  padding: 20px 32px;
+  font-size: 1.3rem;
+  font-weight: 600;
   border: none;
-  border-radius: 8px;
+  border-radius: 12px;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.2s ease;
   text-decoration: none;
   display: inline-block;
   text-align: center;
-  min-height: 56px;
-  min-width: 120px;
+  min-height: 64px;
+  min-width: 140px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 .btn-primary {
-  background-color: #007bff;
+  background-color: #2563eb;
   color: white;
+  border: 3px solid #2563eb;
 }
 
 .btn-primary:hover {
-  background-color: #0056b3;
-  transform: translateY(-2px);
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
 }
 
 .btn-secondary {
-  background-color: #28a745;
+  background-color: #059669;
   color: white;
+  border: 3px solid #059669;
 }
 
 .btn-secondary:hover {
-  background-color: #1e7e34;
-  transform: translateY(-2px);
+  background-color: #047857;
+  border-color: #047857;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
 }
 
 .btn-outline {
-  background-color: transparent;
-  color: #007bff;
-  border: 2px solid #007bff;
+  background-color: white;
+  color: #2563eb;
+  border: 3px solid #2563eb;
 }
 
 .btn-outline:hover {
-  background-color: #007bff;
+  background-color: #2563eb;
   color: white;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
 }
 
 /* Header styles */
 .header {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-color: #1e40af;
   color: white;
-  padding: 1rem 0;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 1.5rem 0;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  border-bottom: 4px solid #1d4ed8;
 }
 
 .header-content {
@@ -109,124 +125,254 @@ p {
 
 .nav {
   display: flex;
-  gap: 2rem;
+  gap: 1.5rem;
   align-items: center;
   flex-wrap: wrap;
 }
 
-.nav a {
+.nav-link {
   color: white;
   text-decoration: none;
-  font-size: 1.1rem;
-  padding: 0.5rem 1rem;
-  border-radius: 4px;
-  transition: background-color 0.3s ease;
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
 }
 
-.nav a:hover {
+.nav-link:hover {
+  background-color: rgba(255,255,255,0.15);
+  border-color: rgba(255,255,255,0.3);
+}
+
+.nav-link.active {
   background-color: rgba(255,255,255,0.2);
+  border-color: rgba(255,255,255,0.4);
+}
+
+.get-help-btn {
+  background-color: #dc2626 !important;
+  border-color: #b91c1c !important;
+  font-weight: 700;
+  animation: pulse 2s infinite;
+}
+
+.get-help-btn:hover {
+  background-color: #b91c1c !important;
+  border-color: #991b1b !important;
+}
+
+.nav-btn {
+  margin-left: 1rem;
+  font-size: 1.1rem;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(220, 38, 38, 0);
+  }
+}
+
+/* Hero button styles */
+.hero-btn {
+  font-size: 1.4rem;
+  padding: 24px 40px;
+  min-height: 72px;
+  min-width: 200px;
+}
+
+/* Feature button styles */
+.feature-btn {
+  margin-top: 1rem;
+  width: 100%;
+  justify-content: center;
+}
+
+/* Primary feature card */
+.primary-feature {
+  border-color: #059669 !important;
+  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+}
+
+.primary-feature:hover {
+  border-color: #047857 !important;
+  box-shadow: 0 8px 32px rgba(5, 150, 105, 0.2);
+}
+
+.primary-feature .feature-icon {
+  background-color: #059669;
+  border-color: #047857;
+}
+
+/* Benefits section */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  margin: 3rem 0;
+}
+
+.benefit-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  text-align: center;
+  border: 3px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.benefit-card:hover {
+  border-color: #2563eb;
+  box-shadow: 0 8px 32px rgba(37, 99, 235, 0.15);
+}
+
+.benefit-icon {
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 1.5rem;
+  background-color: #f8fafc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2563eb;
+  border: 4px solid #e5e7eb;
+}
+
+/* Call to action section */
+.cta-section {
+  background-color: #1e40af;
+  color: white;
+  padding: 5rem 0;
+  text-align: center;
+  border-top: 4px solid #1d4ed8;
 }
 
 /* Card styles */
 .card {
   background: white;
-  border-radius: 12px;
-  padding: 2rem;
-  margin-bottom: 2rem;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-  transition: transform 0.3s ease;
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+  border: 3px solid #e5e7eb;
+  transition: all 0.2s ease;
 }
 
 .card:hover {
-  transform: translateY(-4px);
+  border-color: #2563eb;
+  box-shadow: 0 8px 32px rgba(37, 99, 235, 0.15);
 }
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-  gap: 2rem;
-  margin: 2rem 0;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 2.5rem;
+  margin: 3rem 0;
 }
 
 /* Form styles */
 .form-group {
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
 }
 
 .form-label {
   display: block;
-  margin-bottom: 0.5rem;
-  font-size: 1.1rem;
-  font-weight: bold;
-  color: #333;
+  margin-bottom: 0.8rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1a1a1a;
 }
 
 .form-input {
   width: 100%;
-  padding: 12px 16px;
-  font-size: 1.1rem;
-  border: 2px solid #ddd;
-  border-radius: 6px;
-  transition: border-color 0.3s ease;
+  padding: 16px 20px;
+  font-size: 1.2rem;
+  border: 3px solid #d1d5db;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  min-height: 56px;
 }
 
 .form-input:focus {
   outline: none;
-  border-color: #007bff;
-  box-shadow: 0 0 0 3px rgba(0,123,255,0.25);
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2);
 }
 
 .form-select {
   width: 100%;
-  padding: 12px 16px;
-  font-size: 1.1rem;
-  border: 2px solid #ddd;
-  border-radius: 6px;
+  padding: 16px 20px;
+  font-size: 1.2rem;
+  border: 3px solid #d1d5db;
+  border-radius: 12px;
   background-color: white;
+  min-height: 56px;
 }
 
 /* Hero section */
 .hero {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-color: #1e40af;
   color: white;
-  padding: 4rem 0;
+  padding: 5rem 0;
   text-align: center;
+  border-bottom: 4px solid #1d4ed8;
 }
 
 .hero h1 {
-  font-size: 3rem;
-  margin-bottom: 1rem;
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
 }
 
 .hero p {
-  font-size: 1.3rem;
-  margin-bottom: 2rem;
-  max-width: 600px;
+  font-size: 1.4rem;
+  margin-bottom: 3rem;
+  max-width: 700px;
   margin-left: auto;
   margin-right: auto;
+  line-height: 1.6;
 }
 
 /* Feature sections */
 .features {
-  padding: 4rem 0;
+  padding: 5rem 0;
+  background-color: #f8fafc;
 }
 
 .feature-card {
   text-align: center;
-  padding: 2rem;
+  padding: 2.5rem;
+  background: white;
+  border-radius: 16px;
+  border: 3px solid #e5e7eb;
+  transition: all 0.2s ease;
+}
+
+.feature-card:hover {
+  border-color: #2563eb;
+  box-shadow: 0 8px 32px rgba(37, 99, 235, 0.15);
 }
 
 .feature-icon {
-  width: 80px;
-  height: 80px;
-  margin: 0 auto 1rem;
-  background-color: #007bff;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto 1.5rem;
+  background-color: #2563eb;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
-  font-size: 2rem;
+  font-size: 2.5rem;
+  border: 4px solid #1d4ed8;
 }
 
 /* Pricing section */
@@ -353,6 +499,10 @@ p {
 
 /* Responsive design */
 @media (max-width: 768px) {
+  body {
+    font-size: 18px;
+  }
+  
   .header-content {
     flex-direction: column;
     gap: 1rem;
@@ -363,15 +513,47 @@ p {
   }
   
   .hero h1 {
-    font-size: 2.2rem;
+    font-size: 2.5rem;
   }
   
-  .card-grid {
+  .hero p {
+    font-size: 1.2rem;
+  }
+  
+  .card-grid, .benefits-grid {
     grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .hero-btn {
+    font-size: 1.2rem;
+    padding: 20px 32px;
+    min-width: 180px;
+  }
+  
+  .feature-card, .benefit-card {
+    padding: 2rem;
+  }
+  
+  .feature-icon, .benefit-icon {
+    width: 80px;
+    height: 80px;
   }
   
   .pricing-card.recommended {
     transform: none;
+  }
+  
+  h1 {
+    font-size: 2.2rem;
+  }
+  
+  h2 {
+    font-size: 1.8rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
   }
 }
 
@@ -400,19 +582,20 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 200px;
-  font-size: 1.2rem;
-  color: #666;
+  min-height: 300px;
+  font-size: 1.4rem;
+  color: #1a1a1a;
+  flex-direction: column;
+  gap: 1.5rem;
 }
 
 .spinner {
-  border: 3px solid #f3f3f3;
-  border-top: 3px solid #007bff;
+  border: 4px solid #e5e7eb;
+  border-top: 4px solid #2563eb;
   border-radius: 50%;
-  width: 40px;
-  height: 40px;
+  width: 60px;
+  height: 60px;
   animation: spin 1s linear infinite;
-  margin-right: 1rem;
 }
 
 @keyframes spin {

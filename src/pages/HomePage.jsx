@@ -26,16 +26,16 @@ function HomePage() {
             video support, and simplified tutorials designed just for you.
           </p>
           {user ? (
-            <Link to="/dashboard" className="btn btn-primary">
-              Go to Dashboard
+            <Link to="/dashboard" className="btn btn-primary hero-btn">
+              🏠 Go to My Dashboard
             </Link>
           ) : (
-            <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <Link to="/pricing" className="btn btn-primary">
-                Get Started
+            <div style={{ display: 'flex', gap: '2rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+              <Link to="/video-support" className="btn btn-secondary hero-btn">
+                🆘 Get Help Now
               </Link>
-              <Link to="/guides" className="btn btn-outline">
-                View Free Guides
+              <Link to="/guides" className="btn btn-outline hero-btn">
+                📚 Browse Free Guides
               </Link>
             </div>
           )}
@@ -50,45 +50,17 @@ function HomePage() {
           </h2>
           
           <div className="card-grid">
-            <div className="feature-card">
-              <div className="feature-icon">
-                <Smartphone />
-              </div>
-              <h3>Guided Device Setup</h3>
-              <p>
-                Step-by-step walkthroughs for setting up new smartphones, tablets, 
-                and computers, tailored specifically for senior users.
-              </p>
-              <Link to="/device-setup" className="btn btn-outline">
-                Start Setup
-              </Link>
-            </div>
-
-            <div className="feature-card">
-              <div className="feature-icon">
-                <Settings />
-              </div>
-              <h3>App Configuration</h3>
-              <p>
-                Customize apps and settings for easier senior-friendly use, 
-                including larger text, simplified menus, and accessibility features.
-              </p>
-              <Link to="/app-configuration" className="btn btn-outline">
-                Configure Apps
-              </Link>
-            </div>
-
-            <div className="feature-card">
+            <div className="feature-card primary-feature">
               <div className="feature-icon">
                 <Video />
               </div>
-              <h3>Video Troubleshooting</h3>
+              <h3>🎥 Get Live Help</h3>
               <p>
-                Live video calls with tech experts to walk through problems 
-                and provide real-time support and guidance.
+                Talk face-to-face with our friendly tech experts who specialize in helping seniors. 
+                We'll solve your problem together, step by step.
               </p>
-              <Link to="/video-support" className="btn btn-outline">
-                Get Video Help
+              <Link to="/video-support" className="btn btn-secondary feature-btn">
+                Start Video Call
               </Link>
             </div>
 
@@ -96,13 +68,27 @@ function HomePage() {
               <div className="feature-icon">
                 <BookOpen />
               </div>
-              <h3>Simplified Guides</h3>
+              <h3>📚 Easy Guides</h3>
               <p>
-                Easy-to-follow tutorials with large text, clear visuals, 
-                and step-by-step instructions for common tech issues.
+                Simple tutorials with large pictures and clear instructions. 
+                Learn at your own pace with guides made just for you.
               </p>
-              <Link to="/guides" className="btn btn-outline">
+              <Link to="/guides" className="btn btn-outline feature-btn">
                 Browse Guides
+              </Link>
+            </div>
+
+            <div className="feature-card">
+              <div className="feature-icon">
+                <Smartphone />
+              </div>
+              <h3>📱 Device Help</h3>
+              <p>
+                Get help setting up your phone, tablet, or computer. 
+                We make technology simple and easy to use.
+              </p>
+              <Link to="/device-setup" className="btn btn-outline feature-btn">
+                Get Device Help
               </Link>
             </div>
           </div>
@@ -110,46 +96,43 @@ function HomePage() {
       </section>
 
       {/* Benefits Section */}
-      <section style={{ backgroundColor: '#f8f9fa', padding: '4rem 0' }}>
+      <section style={{ backgroundColor: '#f8fafc', padding: '5rem 0' }}>
         <div className="container">
           <h2 style={{ textAlign: 'center', marginBottom: '3rem' }}>
-            Why Seniors and Families Choose TechBuddy
+            Why TechBuddy is Perfect for You
           </h2>
           
-          <div className="card-grid">
-            <div className="card">
-              <Users size={48} style={{ color: '#007bff', marginBottom: '1rem' }} />
-              <h3>Senior-Focused Design</h3>
+          <div className="benefits-grid">
+            <div className="benefit-card">
+              <div className="benefit-icon">
+                <Heart size={64} />
+              </div>
+              <h3>👥 Patient & Kind</h3>
               <p>
-                Every feature is designed with seniors in mind - large buttons, 
-                clear text, and intuitive navigation make technology accessible.
+                Our experts understand that learning technology takes time. 
+                We're patient, kind, and never make you feel rushed.
               </p>
             </div>
 
-            <div className="card">
-              <Clock size={48} style={{ color: '#28a745', marginBottom: '1rem' }} />
-              <h3>Available When You Need It</h3>
+            <div className="benefit-card">
+              <div className="benefit-icon">
+                <Shield size={64} />
+              </div>
+              <h3>🔒 Safe & Private</h3>
               <p>
-                Get help when you need it most with 24/7 access to guides and 
-                priority video support scheduling.
+                Your information is completely safe with us. 
+                We never share your data and all calls are secure.
               </p>
             </div>
 
-            <div className="card">
-              <Shield size={48} style={{ color: '#ffc107', marginBottom: '1rem' }} />
-              <h3>Safe & Secure</h3>
+            <div className="benefit-card">
+              <div className="benefit-icon">
+                <Clock size={64} />
+              </div>
+              <h3>⏰ Always Available</h3>
               <p>
-                Your privacy and security are our top priorities. All sessions 
-                are encrypted and your data is never shared.
-              </p>
-            </div>
-
-            <div className="card">
-              <Heart size={48} style={{ color: '#dc3545', marginBottom: '1rem' }} />
-              <h3>Patient & Understanding</h3>
-              <p>
-                Our support team specializes in helping seniors and understands 
-                the unique challenges of learning new technology.
+                Get help whenever you need it. Our guides are available 24/7, 
+                and video support is just a click away.
               </p>
             </div>
           </div>
@@ -192,15 +175,20 @@ function HomePage() {
       </section>
 
       {/* Call to Action */}
-      <section style={{ background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', color: 'white', padding: '4rem 0', textAlign: 'center' }}>
+      <section className="cta-section">
         <div className="container">
-          <h2 style={{ marginBottom: '1rem' }}>Ready to Make Technology Easy?</h2>
-          <p style={{ fontSize: '1.2rem', marginBottom: '2rem', maxWidth: '600px', margin: '0 auto 2rem' }}>
-            Join thousands of seniors who have made technology a friend, not a frustration.
+          <h2 style={{ marginBottom: '1.5rem', color: 'white' }}>Ready to Get Help?</h2>
+          <p style={{ fontSize: '1.3rem', marginBottom: '3rem', maxWidth: '600px', margin: '0 auto 3rem', color: 'white' }}>
+            Don't struggle with technology alone. Our friendly experts are here to help you every step of the way.
           </p>
-          <Link to="/pricing" className="btn btn-secondary">
-            Start Your Journey Today
-          </Link>
+          <div style={{ display: 'flex', gap: '2rem', justifyContent: 'center', flexWrap: 'wrap' }}>
+            <Link to="/video-support" className="btn btn-secondary hero-btn">
+              🆘 Get Help Now
+            </Link>
+            <Link to="/pricing" className="btn btn-outline hero-btn" style={{ backgroundColor: 'white', color: '#1e40af' }}>
+              💳 View Plans
+            </Link>
+          </div>
         </div>
       </section>
     </div>
